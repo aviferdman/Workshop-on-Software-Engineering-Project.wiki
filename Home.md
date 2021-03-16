@@ -10,3 +10,4 @@ Traceability in project:
 
 for easy search in code
 * Tracking table- requirement number, use cases ids, tests, code classes and functions.
+* each task will belong to a milestone and will be labeled according to priority- low, mid, high, critical, if task's due date is earlier than milestone's it will be written on the first line in the description 
