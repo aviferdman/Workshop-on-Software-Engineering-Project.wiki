@@ -16,3 +16,5 @@ for easy search in code
 * add links to wiki- class diagram, archi diagram, original requirement document, glossary
 * use case id: manually incremented counter, deletion of use case will not change the counter or id of other use cases
 * glossary will be a wiki page arranged by category, table of contents
+* commit documents such as the class and architecture diagrams in the end of each version (or even sometimes mid version if desired)
+* tag the last commit at the end of each release, marking the end of a version
