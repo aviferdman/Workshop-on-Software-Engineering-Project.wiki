@@ -5,6 +5,8 @@ Traceability in project:
 * if a task is implements a specific requirement it will reference it.
 * every commit and pull request will link a use case if possible
 * every important class or function will refence a use case in the following format:
+
 //use case id : link to issue
+
 for easy search in code
 * Tracking table- requirement number, use cases ids, tests, code classes and functions.
