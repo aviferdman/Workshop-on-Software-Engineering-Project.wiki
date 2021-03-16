@@ -14,3 +14,5 @@ for easy search in code
 * in tracking table there will be a link to the relevant requirement issue and use case issue.
 * each use case issue will include the use case description and acceptance test table.
 * add links to wiki- class diagram, archi diagram, original requirement document, glossary
+* use case id: manually incremented counter, deletion of use case will not change the counter or id of other use cases
+* glossary will be a wiki page arranged by category, table of contents
