@@ -11,3 +11,6 @@ Traceability in project:
 for easy search in code
 * Tracking table- requirement number, use cases ids, tests, code classes and functions.
 * each task will belong to a milestone and will be labeled according to priority- low, mid, high, critical, if task's due date is earlier than milestone's it will be written on the first line in the description- due date: dd/mm/yyyy
+* in tracking table there will be a link to the relevant requirement issue and use case issue.
+* each use case issue will include the use case description and acceptance test table.
+* add links to wiki- class diagram, archi diagram, original requirement document
