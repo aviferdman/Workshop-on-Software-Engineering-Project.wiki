@@ -3,8 +3,8 @@
 Table of contents:
 * [Tasks management](#tasks-management)
   * [Definition](#definition)
-  * Prioritization
-  * Scheduling
+  * [Prioritization](#prioritization)
+  * [Scheduling](#scheduling)
 * Traceability
 * Documents and diagrams management
 
