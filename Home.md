@@ -1,6 +1,6 @@
 # Project Management
 
-Table of contents:
+### Table of contents:
 * [Tasks management](#tasks-management)
   * [Definition](#definition)
   * [Prioritization](#prioritization)
