@@ -1,7 +1,7 @@
 1. [test link](#test)
-- h
+2. h
    - g
-    1.1. [test sub-header link](#test-sub-header)
+        2.1. [test sub-header link](#test-sub-header)
 ***
 
 # Test
