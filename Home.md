@@ -14,6 +14,8 @@ A task is represented as an issue.
 
 ### Prioritization
 Priorities are represented as labels applied on the task's issues.
+Each priority label is named `priority- <priority>`\
+where `<priority>` is the actual priority class.\
 There are multiple priority classes:
 * **Low**
 * **Mid**
