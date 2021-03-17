@@ -28,6 +28,8 @@ Thus, tasks have gross estimates on their completion deadline.\
 If further tuning is needed, it can be specified in the first line of the task's issue description\
 using the following format: `Due Date: dd/MM/yyyy`
 
+***
+
 Traceability in project:
 * every requirement  will be saved as an issue
 * every use case will reference it's requirements
