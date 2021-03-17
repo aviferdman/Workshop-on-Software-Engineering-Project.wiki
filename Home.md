@@ -1,8 +1,8 @@
 # Project Management
 
 Table of contents:
-* Tasks management
-  * Definition
+* [Tasks management](#tasks-management)
+  * [Definition](#definition)
   * Prioritization
   * Scheduling
 * Traceability
