@@ -8,6 +8,8 @@
 ## User Types
    ### user
        guest or member
+   ### guest
+       guest or member
 
 
       
