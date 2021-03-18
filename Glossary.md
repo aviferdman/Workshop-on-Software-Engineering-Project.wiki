@@ -9,7 +9,7 @@
    ### user
        guest or member
    ### guest
-       guest or member
+       a user who didn't sign up to the system, or didn't log in to the system
 
 
       
