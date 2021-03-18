@@ -7,7 +7,7 @@
 
 ## User Types
    ### user
-       guest or member
+ guest or member
 
 
       
