@@ -3,6 +3,7 @@
 ### Table of contents:
 * [User Types](#user-types)
   - [user](#user)
+  - [guest](#guest)
 
 
 ## User Types
