@@ -6,7 +6,8 @@
 
 
 ## User Types
-   ### user ### guest or member
+   ### user
+       guest or member
 
 
       
