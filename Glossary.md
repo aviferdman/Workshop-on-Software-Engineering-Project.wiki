@@ -14,7 +14,8 @@
    ### shop owner
        a member that is either a shop founder or has been assigned as an owner by another owner.
    ### shop manager
-       a member that was assigned by a shop owner or another shop manager with the appropriate authority as the shop manager
+       a member that was assigned by a shop owner or another shop manager with the appropriate
+       authority as the shop manager
 
 
       
