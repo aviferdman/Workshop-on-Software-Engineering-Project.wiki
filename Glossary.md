@@ -2,12 +2,6 @@
 
 ### Table of contents:
 * [User Types](#user-types)
-  - [user](#user)
-  - [guest](#guest)
-  - [member](#member)
-  - [shop founder](#shop-founder)
-  - [shop owner](#shop-owner)
-  - [shop manager](#shop-manager)
 
 
 ## User Types
