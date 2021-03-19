@@ -1,6 +1,5 @@
 ### Table of contents:
 * [User Types](#user-types)
-* [system manager](#system-manager)
 
 
 ## User Types
