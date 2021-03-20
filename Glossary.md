@@ -5,7 +5,6 @@
 * [Market](#Market)
 * [Transactions](#Transactions)
 * [External Systems](#External-Systems)
-* [External Delivery System](#External-Delivery-System)
 
 
 ## Users
