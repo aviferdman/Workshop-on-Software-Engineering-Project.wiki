@@ -86,3 +86,5 @@
 ## External Systems
    ### External Delivery System
        An external system responsible for supplying the products to the costumers.
+   ### External Payment System
+       An external system responsible for money transfer.
