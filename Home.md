@@ -54,6 +54,8 @@ For easy search in code
 
 ## Documents and diagrams management
 
-
+* Architecture Diagram
+* Class Diagram (White)
+* Glossary
 
 ***
