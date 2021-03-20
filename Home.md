@@ -56,6 +56,6 @@ For easy search in code
 
 * [Architecture Diagram](https://drive.google.com/file/d/1b0PAvgWk67sDrSV6EiUz8-0T90tZG0RS/view?usp=sharing)
 * [Class Diagram (White)](https://drive.google.com/file/d/1UU_OYvZ3zd-_uJ8EjmepWBMQiJHIOYFc/view)
-* Glossary
+* [Glossary](https://github.com/aviferdman/Workshop-on-Software-Engineering-Project/wiki/Glossary)
 
 ***
