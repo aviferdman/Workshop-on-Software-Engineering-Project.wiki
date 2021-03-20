@@ -6,7 +6,7 @@
   * [Prioritization](#prioritization)
   * [Scheduling](#scheduling)
 * [Traceability](#Traceability)
-* Documents and diagrams management
+* [Documents and diagrams management](#Documents-and-diagrams-management)
 
 ## Tasks management
 ### Definition
@@ -51,3 +51,5 @@ For easy search in code
 * Tag the last commit at the end of each release, marking the end of a version
 
 ***
+
+##Documents and diagrams management
