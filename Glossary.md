@@ -1,16 +1,22 @@
 ## Table of contents:
-* [User Types](#User-types)
+* [User Types:](#User-types)
+   * [State between user and system](#State between user and system)
+   * [State between user and store](#State between user and store)
 * [Market](#Market)
 * [Transactions](#Transactions)
 
 
 ## User Types
+   ## State between user and system
    ### User
        Guest or member
    ### Guest
        A user who didn't sign up to the system, or didn't log in to the system.
    ### Member
        A user who sign up to the system, and logged in to the system.
+   ### System manager
+       The person in charge of the whole market system.
+   ## State between user and store
    ### Shop founder
        A member that opened the shop.
    ### Shop owner
@@ -18,8 +24,6 @@
    ### Shop manager
        A member that was assigned by a shop owner or another shop manager with the appropriate
        authority as the shop manager.
-   ### System manager
-       The person in charge of the whole market system.
 
 ## Market
    ### Product
