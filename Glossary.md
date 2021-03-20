@@ -8,24 +8,24 @@
 
 ## Users
    ## State between user and system
-      ### User
-          Guest or member
-      ### Guest
-          A user who didn't sign up to the system, or didn't log in to the system.
-      ### Member
-          A user who sign up to the system, and logged in to the system.
-      ### System manager
-          The person in charge of the whole market system.
+   ### User
+       Guest or member
+   ### Guest
+       A user who didn't sign up to the system, or didn't log in to the system.
+   ### Member
+       A user who sign up to the system, and logged in to the system.
+   ### System manager
+       The person in charge of the whole market system.
    ## State between user and store
-      ### Shop founder
-          A member that opened the shop.
-      ### Shop owner
-          A member that is either a shop founder or has been assigned as an owner by another owner.
-      ### Shop manager
-          A member that was assigned by a shop owner or another shop manager with the appropriate
-          authority as the shop manager.
+   ### Shop founder
+       A member that opened the shop.
+   ### Shop owner
+       A member that is either a shop founder or has been assigned as an owner by another owner.
+   ### Shop manager
+       A member that was assigned by a shop owner or another shop manager with the appropriate
+       authority as the shop manager.
    ### Permission
-          A collection of activities which the user is allowed to do.
+       A collection of activities which the user is allowed to do.
 
 ## Market
    ### Product
