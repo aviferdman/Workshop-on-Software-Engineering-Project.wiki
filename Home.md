@@ -6,7 +6,7 @@
   * [Prioritization](#prioritization)
   * [Scheduling](#scheduling)
 * [Traceability](#Traceability)
-* [Documents and diagrams management](#documents-and-diagrams-management)
+* [Documents and diagrams management](#Documents-and-diagrams-management)
 
 ## Tasks management
 ### Definition
@@ -52,4 +52,4 @@ For easy search in code
 
 ***
 
-##Documents and diagrams management
+## Documents and diagrams management
