@@ -4,6 +4,10 @@
    * [State between user and store](#State-between-user-and-store)
 * [Market](#Market)
 * [Transactions](#Transactions)
+* [Purchase Types](#Purchase-Types)
+* [Purchase Policy](#Purchase-Policy)
+* [Discount Types](#Discount-Types)
+* [Discount Policy](#Discount-Policy)
 * [External Systems](#External-Systems)
 
 
@@ -46,6 +50,38 @@
    ### History
        Saves the purchases made in the system. Let users see their past purchases. Let shop managers with suitable permissions see past purchases made 
        from the shop.
+
+## Purchase Types
+   ### Immediate Purchase
+       the user pays the product's tag price and immediately buys it.
+   ### Purchase Offer
+       the user offers a price for the product, the seller may accept or refuse the offer. The user buys the product only after the seller accept the 
+       offer.
+   ### Auction sale
+       A product has an initial price, users may offer a greater price as long as the auction is still running. At the end of the auction, the user that 
+       offered the greatest price buys the product. If no valid offer has been made by any user, the product is not sold.
+   ### Lottery Purchase
+       A product has a price and purchase period in which it can be bought. Users can buy winning chances for the product. Users may buy chances in any 
+       price as long as the total payments from all the participants does not exceed the product's price. When the total payment reach the product's 
+       price, a lottery for the product is conducted where each user's chance to win is in proportion to the price they payed. The winner of the lottery    
+       buys the product. If the total payment does not reach the product's price in time, the product is not sold and the participants are refunded.
+
+## Purchase Policy
+   ### Defines who is allowed to purchase products in the store, the possible purchase types and their principles.
+
+## Discount Types
+   ### Visible Discount
+       Composed of discount percentage and duration. During the discount's duration, users will be able to see the product's discounted price, original 
+       price and the discount's end date.
+   ### Conditional Discount
+       Composed of discount percentage, duration and discount's conditions. Similarly to a visible discount, the users will be able to see the discount 
+       of the product, but the users must answer the discount's conditions in order to receive it.
+   ### Hidden Discount
+       Composed of discount percentage, duration and discount code. This discount is not visible to users. At payment, a user can add a discount code 
+       and if the discount's duration didn't pass, they receive the discount.
+
+## Discount Policy
+   ### Defines who is allowed to get the discount and in which way, while purchasing products in the shop, the discount types, and their principles. 
 
 ## External Systems
    ### External Delivery System
