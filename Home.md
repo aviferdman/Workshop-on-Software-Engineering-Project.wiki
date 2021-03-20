@@ -30,7 +30,7 @@ using the following format: `Due Date: DD/MM/YYYY`
 
 ***
 
-### Traceability:
+## Traceability
 * Every requirement  will be saved as an issue
 * Every use case will reference it's requirements
 * Every requirement will reference it's use cases
@@ -49,3 +49,5 @@ For easy search in code
 * Glossary will be a wiki page arranged by category, table of contents
 * Commit documents such as the class and architecture diagrams in the end of each version (or even sometimes mid version if desired)
 * Tag the last commit at the end of each release, marking the end of a version
+
+***
