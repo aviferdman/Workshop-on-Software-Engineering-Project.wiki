@@ -1,4 +1,4 @@
-### Table of contents:
+## Table of contents:
 * [User Types](#User-types)
 * [Market](#Market)
 * [Transactions](#Transactions)
