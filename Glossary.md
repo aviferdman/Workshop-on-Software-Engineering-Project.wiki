@@ -4,6 +4,8 @@
    * [State between user and store](#State-between-user-and-store)
 * [Market](#Market)
 * [Transactions](#Transactions)
+* [External Systems](#External-Systems)
+* [External Delivery System](#External-Delivery-System)
 
 
 ## Users
@@ -46,4 +48,6 @@
        Saves the purchases made in the system. Let users see their past purchases. Let shop managers with suitable permissions see past purchases made 
        from the shop.
 
-      
+## External Systems
+   ### External Delivery System
+       An external system responsible for supplying the products to the costumers.
