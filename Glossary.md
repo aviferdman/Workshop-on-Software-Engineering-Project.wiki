@@ -9,7 +9,7 @@
 ## Users
    ## State between user and system
    ### User
-       Guest or member
+       Guest or member.
    ### Guest
        A user who didn't sign up to the system, or didn't log in to the system.
    ### Member
@@ -35,7 +35,7 @@
    ### Policy
        A collection of rules which the stores enables.
    ### Shopping basket
-       A collection of product which a user chose from a specific store
+       A collection of product which a user chose from a specific store.
    ### Shopping cart
        A collection of all the shoping baskets of a specific user. A user can purchase only the whole shopping cart.
  
