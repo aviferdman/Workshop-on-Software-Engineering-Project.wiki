@@ -55,7 +55,7 @@ For easy search in code
 ## Documents and diagrams management
 
 * [Architecture Diagram](https://drive.google.com/file/d/1b0PAvgWk67sDrSV6EiUz8-0T90tZG0RS/view?usp=sharing)
-* Class Diagram (White)
+* [Class Diagram (White)](https://drive.google.com/file/d/1UU_OYvZ3zd-_uJ8EjmepWBMQiJHIOYFc/view)
 * Glossary
 
 ***
