@@ -1,5 +1,5 @@
 ## Table of contents:
-* [User Types:](#User-types)
+* [User Types](#User-types)
    * [State between user and system](#State-between-user-and-system)
    * [State between user and store](#State-between-user-and-store)
 * [Market](#Market)
