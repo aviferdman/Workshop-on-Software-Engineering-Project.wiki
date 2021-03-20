@@ -37,8 +37,7 @@ using the following format: `Due Date: DD/MM/YYYY`
 * If a task is implements a specific requirement it will reference it.
 * Every commit and pull request will link a use case if possible
 * Every important class or function will refence a use case in the following format:
-
-//use case id : link to issue
+  //use case id : link to issue
 
 For easy search in code
 * Tracking table - requirement number, use cases ids, tests, code classes and functions.
