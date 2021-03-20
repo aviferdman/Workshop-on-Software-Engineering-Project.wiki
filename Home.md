@@ -5,7 +5,7 @@
   * [Definition](#definition)
   * [Prioritization](#prioritization)
   * [Scheduling](#scheduling)
-* Traceability
+* [Traceability](#Traceability)
 * Documents and diagrams management
 
 ## Tasks management
@@ -30,7 +30,7 @@ using the following format: `Due Date: DD/MM/YYYY`
 
 ***
 
-Traceability in project:
+### Traceability:
 * Every requirement  will be saved as an issue
 * Every use case will reference it's requirements
 * Every requirement will reference it's use cases
