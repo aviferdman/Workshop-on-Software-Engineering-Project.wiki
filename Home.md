@@ -41,11 +41,11 @@ Traceability in project:
 //use case id : link to issue
 
 For easy search in code
-* Tracking table- requirement number, use cases ids, tests, code classes and functions.
+* Tracking table - requirement number, use cases ids, tests, code classes and functions.
 * Each task will belong to a milestone and will be labeled according to priority- low, mid, high, critical, if task's due date is earlier than milestone's it will be written on the first line in the description- due date: dd/mm/yyyy
 * In tracking table there will be a link to the relevant requirement issue and use case issue.
 * Each use case issue will include the use case description and acceptance test table.
-* Add links to wiki- class diagram, archi diagram, original requirement document, glossary
+* Add links to wiki - class diagram, archi diagram, original requirement document, glossary
 * Use case id: manually incremented counter, deletion of use case will not change the counter or id of other use cases
 * Glossary will be a wiki page arranged by category, table of contents
 * Commit documents such as the class and architecture diagrams in the end of each version (or even sometimes mid version if desired)
