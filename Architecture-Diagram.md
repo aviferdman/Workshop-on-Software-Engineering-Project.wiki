@@ -1,1 +1,0 @@
-[Link to the diagram](https://drive.google.com/file/d/1b0PAvgWk67sDrSV6EiUz8-0T90tZG0RS/view?usp=sharing)
