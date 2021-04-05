@@ -22,13 +22,13 @@
    ### System manager
        The person in charge of the whole market system.
    ## State between user and store
-   ### Shop founder
-       A member that opened the shop.
-   ### Shop owner
-       A member that is either a shop founder or has been assigned as an owner by another owner.
-   ### Shop manager
-       A member that was assigned by a shop owner or another shop manager with the appropriate
-       authority as the shop manager.
+   ### Store founder
+       A member that opened the Store.
+   ### Store owner
+       A member that is either a store founder or has been assigned as an owner by another owner.
+   ### Store manager
+       A member that was assigned by a store owner or another store manager with the appropriate
+       authority as the store manager.
    ### Permission
        A collection of activities which the user is allowed to do.
 
@@ -48,8 +48,8 @@
    ### Purchase
        The marked cart's price is calculated. If all the products are still available the user transfer money to the stores and deliveries are set.
    ### History
-       Saves the purchases made in the system. Let users see their past purchases. Let shop managers with suitable permissions see past purchases made 
-       from the shop.
+       Saves the purchases made in the system. Let users see their past purchases. Let store managers with suitable permissions see past purchases made 
+       from the store.
 
 ## Purchase Types
    ### Immediate Purchase
@@ -81,7 +81,7 @@
        and if the discount's duration didn't pass, they receive the discount.
 
 ## Discount Policy
-   ### Defines who is allowed to get the discount and in which way, while purchasing products in the shop, the discount types, and their principles. 
+   ### Defines who is allowed to get the discount and in which way, while purchasing products in the store, the discount types, and their principles. 
 
 ## External Systems
    ### External Delivery System
