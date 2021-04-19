@@ -57,6 +57,7 @@ For easy search in code
 * [Architecture Diagram](https://app.diagrams.net/#G1b0PAvgWk67sDrSV6EiUz8-0T90tZG0RS)
 * [Class Diagram (White)](https://drive.google.com/file/d/1UU_OYvZ3zd-_uJ8EjmepWBMQiJHIOYFc/view)
 * [Glossary](https://github.com/aviferdman/Workshop-on-Software-Engineering-Project/wiki/Glossary)
+* [Correctness Constraints](https://github.com/aviferdman/Workshop-on-Software-Engineering-Project/wiki/Correctness-Constraints)
 * [Login StateChart](https://drive.google.com/file/d/1fG7DMU3v3qYsbh9ezIelFHlVFMFxh6k6/view?usp=sharing) 
 * [Assign Shop Manager StateChart](https://drive.google.com/file/d/1US7SViHn6QmXoU_5EdAmFDoOUJtVBVGM/view?usp=sharing) 
 
