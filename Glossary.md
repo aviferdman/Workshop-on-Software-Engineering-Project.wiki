@@ -9,7 +9,6 @@
 * [Discount Types](#Discount-Types)
 * [Discount Policy](#Discount-Policy)
 * [External Systems](#External-Systems)
-* [Store owner](#Store-owner)
 
 
 ## Users
