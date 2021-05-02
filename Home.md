@@ -60,5 +60,6 @@ For easy search in code
 * [Correctness Constraints](https://github.com/aviferdman/Workshop-on-Software-Engineering-Project/wiki/Correctness-Constraints)
 * [Login StateChart](https://drive.google.com/file/d/1fG7DMU3v3qYsbh9ezIelFHlVFMFxh6k6/view?usp=sharing) 
 * [Assign Shop Manager StateChart](https://drive.google.com/file/d/1US7SViHn6QmXoU_5EdAmFDoOUJtVBVGM/view?usp=sharing) 
+* [UI specification document](https://github.com/aviferdman/Workshop-on-Software-Engineering-Project/wiki/UI-Specification-Document)
 
 ***
