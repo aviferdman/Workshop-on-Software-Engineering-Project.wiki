@@ -8,6 +8,7 @@
 * [Purchase Policy](#Purchase-Policy)
 * [Discount Types](#Discount-Types)
 * [Discount Policy](#Discount-Policy)
+* [Bids](#Bids)
 * [External Systems](#External-Systems)
 
 
@@ -82,6 +83,11 @@
 
 ## Discount Policy
    ### Defines who is allowed to get the discount and in which way, while purchasing products in the store, the discount types, and their principles. 
+
+## Bids
+   ### Defines a special price for product in store.
+   ### Once the bid is accepted by all owners and founder, the user would buy the product with the bid suggested price.
+   ### Once the bid is disinclined by any of the owners or the founer, it wouldn't be rellevant anymore.
 
 ## External Systems
    ### External Delivery System
